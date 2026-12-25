@@ -442,7 +442,7 @@ patchwaitを足しても、見張れる範囲は限られる。
 
 ## 同じ点検を試すための手順とプロンプト
 
-公開してるのは、点検の本体のsecurity-loop、そこから呼ぶpatchwait、定期点検から外したscanmuxの3つ。
+点検の本体のsecurity-loop、そこから呼ぶpatchwait、定期点検から外したscanmuxの3つは、GitHubで公開してる。
 
 いずれもMITライセンスを適用した。
 
